@@ -1,0 +1,11 @@
+1. JDK version - 18
+
+2. Brief explanation of “Hello World” program run.
+2.1 public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+2.2 The JVM starts execution from the main() method, executes statements inside it, 
+    prints “Hello World” to the console, and then terminates the program.

@@ -1,0 +1,31 @@
+1. JVM
+JVM is the engine that runs Java programs.
+It reads Java bytecode
+Converts it into instructions your computer understands
+Runs the program safely
+
+2. JRE
+JRE is what you need to RUN a Java program.
+JRE contains JVM and Java standard libraries (like System.out.println)
+
+3. JDK
+JDK is what you need to WRITE and RUN Java programs.
+It contains:
+JRE
+Compiler (javac)
+Developer tools
+
+4. Bytecode
+Bytecode is the middle form of Java code.
+Java code (.java)
+   ↓ compiler
+Bytecode (.class)
+   ↓ JVM
+Runs on computer
+Bytecode is not machine-specific
+JVM understands bytecode
+
+5. “Write Once, Run Anywhere”
+It means you write a Java program once, and it can run on any computer.
+You don’t need to change the code for Windows, Mac, or Linux.
+Java programs run on any system because JVM converts common bytecode into system-specific instructions.

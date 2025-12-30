@@ -1,0 +1,6 @@
+* **Why ArrayList?** We chose `ArrayList` over standard arrays because it provides **dynamic resizing**. 
+Since we don't know the number of students beforehand, a fixed array would be too restrictive or wasteful.
+* **Why Static members?** Used in `IdGenerator` so that the `idCounter` is shared across all instances. 
+This ensures every student gets a unique ID regardless of where the object is created.
+* **Why Inheritance?** By using a `Person` base class, we avoided repeating fields 
+like `firstName` and `lastName` in multiple classes, making the code easier to maintain.

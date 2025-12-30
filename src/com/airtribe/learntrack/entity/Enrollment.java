@@ -1,0 +1,23 @@
+package com.airtribe.learntrack.entity;
+import java.time.LocalDate;
+public class Enrollment {
+    private int id;
+    private int studentId;
+    private int courseId;
+    private LocalDate enrollmentDate;
+    private String status; // "ACTIVE", "COMPLETED", "CANCELLED"
+
+    public Enrollment(int id, int studentId, int courseId) {
+        this.id = id;
+        this.studentId = studentId;
+        this.courseId = courseId;
+        this.enrollmentDate = LocalDate.now(); // Sets current date automatically
+        this.status = "ACTIVE";
+    }
+
+    // Getters and Setters
+    public int getStudentId() { return studentId; }
+    public int getCourseId() { return courseId; }
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+}
